@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - NPC
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Persona
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Ground
+    uniqueID: 2442617107
+    locked: 0
+  - name: water
+    uniqueID: 1659236189
+    locked: 0
+  - name: Props
+    uniqueID: 793929711
+    locked: 0
+  - name: Persona
+    uniqueID: 2977585863
+    locked: 0
+  - name: Players
+    uniqueID: 201839903
+    locked: 0
+  - name: Props2
+    uniqueID: 818185713
+    locked: 0
+  - name: UI
+    uniqueID: 753534939
+    locked: 0
+  m_RenderingLayers:
+  - Default
